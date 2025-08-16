@@ -1,0 +1,13 @@
+*{
+  margin : 0 ;
+  padding : 0 ;
+  box-sizing: border-box;
+  font-family : sans-serif ;
+}
+
+.container{
+  width : 100vw ;
+  min-height: 100vh ;
+  background-image : url(https://images.saymedia-content.com/.image/c_limit%2Ccs_srgb%2Cfl_progressive%2Cq_auto:eco%2Cw_700/MTkyOTkyMzE2OTQ3Mzc1MzI1/website-background-templates.jpg);
+  background-size: cover;
+}
